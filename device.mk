@@ -163,9 +163,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
 
-# Dolby
-PRODUCT_PACKAGES += \
-    XiaomiDolby
+# Dolby (handled by ArrowOS-HK vendor/lunaris/dolby if enabled)
 
 # Hotword enrollment (handled by vendor/gapps in ArrowOS-HK)
 
